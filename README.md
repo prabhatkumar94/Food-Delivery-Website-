@@ -140,10 +140,4 @@ It uses locally defined food data and React Context for cart state management. B
 
 GitHub: [@prabhatkumar94](https://github.com/prabhatkumar94)
 
-## 📄 License
-
-This project is available for learning and educational purposes. Add a formal open-source license if you intend to distribute it under specific reuse terms.
-
----
-
 ⭐ If you find this project interesting, consider giving the repository a star!
